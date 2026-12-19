@@ -7839,8 +7839,8 @@ __metadata:
   linkType: hard
 
 "vue-router@npm:^5.0.0":
-  version: 5.7.2
-  resolution: "vue-router@npm:5.7.2"
+  version: 5.7.5
+  resolution: "vue-router@npm:5.7.5"
   dependencies:
     "@vue-macros/common": "npm:^3.1.4"
     "@vue/devtools-api": "npm:^8.2.1"
@@ -7873,7 +7873,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10c0/f781048c3e582325130eed3c887f8f0c0e0c06d8dcb7d6a978b10fed527d36c121a6d363a236b4e0bee23693286e47a5f500eb7894b0e9c9e9cd16fd7eb783d3
+  checksum: 10c0/70b821cd1a4d65c259884d68caa362f1e7f05e39b64aac210d2de315be5e45e5eac0b69c0046ed97fe4c6fa043deed61d45e6c66d89c45841cce3d659ea1670b
   languageName: node
   linkType: hard
 
